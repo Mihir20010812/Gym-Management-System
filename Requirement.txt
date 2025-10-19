@@ -1,0 +1,15 @@
+##Requirements
+
+To run this project, you need the following installed:
+
+### Software
+- Python 3.8 or higher  
+- Django 4.x  
+- SQLite (comes with Django by default)  
+- Visual Studio Code / PyCharm / any text editor  
+- Web browser (Chrome, Edge, Firefox)
+
+### Python Libraries
+You can install all dependencies using:
+```bash
+pip install -r requirements.txt
